@@ -11,7 +11,7 @@
   "author": "0r31",
   "license": "MIT",
   "dependencies": {
-    "adm-zip": "^0.4.16",
+    "adm-zip": "^0.6.0",
     "dotenv": "^8.2.0",
     "xml2js": "^0.5.0"
   }
